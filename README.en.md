@@ -4,7 +4,7 @@
 
 <p align="center"><a href="README.md">简体中文</a> · <strong>English</strong></p>
 
-<p align="center"><strong>V0.9.8.5</strong> · <a href="https://liusuo135.github.io/LingLong-WMS/">Live demo (pending)</a> · <a href="https://github.com/liusuo135/LingLong-WMS/raw/refs/heads/main/downloads/LingLong-WMS-V0.9.8.5.html">Download HTML</a> · <a href="https://github.com/liusuo135/LingLong-WMS/raw/refs/heads/main/downloads/LingLong-WMS-V0.9.8.5.zip">Full package</a></p>
+<p align="center"><strong>V0.9.8.5</strong> · <a href="https://liusuo135.github.io/LingLong-WMS/">Live demo</a> · <a href="https://github.com/liusuo135/LingLong-WMS/raw/refs/heads/main/downloads/LingLong-WMS-V0.9.8.5.html">Download HTML</a> · <a href="https://github.com/liusuo135/LingLong-WMS/raw/refs/heads/main/downloads/LingLong-WMS-V0.9.8.5.zip">Full package</a></p>
 
 # LingLong WMS
 

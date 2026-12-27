@@ -4,7 +4,7 @@
 
 <p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a></p>
 
-<p align="center"><strong>V0.9.8.5</strong> · <a href="https://liusuo135.github.io/LingLong-WMS/">在线体验（待启用）</a> · <a href="https://github.com/liusuo135/LingLong-WMS/raw/refs/heads/main/downloads/LingLong-WMS-V0.9.8.5.html">下载单文件</a> · <a href="https://github.com/liusuo135/LingLong-WMS/raw/refs/heads/main/downloads/LingLong-WMS-V0.9.8.5.zip">完整下载包</a></p>
+<p align="center"><strong>V0.9.8.5</strong> · <a href="https://liusuo135.github.io/LingLong-WMS/">在线体验</a> · <a href="https://github.com/liusuo135/LingLong-WMS/raw/refs/heads/main/downloads/LingLong-WMS-V0.9.8.5.html">下载单文件</a> · <a href="https://github.com/liusuo135/LingLong-WMS/raw/refs/heads/main/downloads/LingLong-WMS-V0.9.8.5.zip">完整下载包</a></p>
 
 # LingLong WMS · 玲珑仓库
 
