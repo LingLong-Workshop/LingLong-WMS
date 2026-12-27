@@ -8,11 +8,16 @@
 
 # LingLong WMS
 
-A friend gave me a parts organizer that cost just a few yuan.
+A friend gave me a parts organizer that cost just a few yuan. It came with a sheet of blank labels.
 
 Fitting “100Ω, 0603, ±1%” on a tiny label was a squeeze. Every time I moved a part, I’d have to print another one. **What if I just numbered the slots and let Excel keep track of what was inside?**
 
 That’s how LingLong started.
+
+<p align="center">
+  <img src=".github/assets/first-parts-box.webp" width="600" alt="The original blue parts organizer with a sheet of blank labels on top"><br>
+  <em>I built a warehouse management system so I wouldn’t have to keep rewriting labels.</em>
+</p>
 
 ## Try it with the demo
 
