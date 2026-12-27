@@ -1,21 +1,42 @@
 name: LingLong Release and Pages
 on:
+  push:
+    branches: [main]
+    paths: ['src/**','scripts/**','tests/**','VERSION','requirements.txt','.github/workflows/release.yml']
+  pull_request:
   workflow_dispatch:
     inputs:
-      version:
-        description: 'Publish from downloads (e.g. 0.9.8.5), or leave blank to redeploy Latest'
-        required: false
-        type: string
+      action:
+        type: choice
+        description: Select action
+        options: [check, publish, redeploy]
+        default: check
   release:
     types: [published, released, edited]
 permissions:
   contents: read
-concurrency:
-  group: linglong-production
-  cancel-in-progress: false
 jobs:
+  build:
+    if: github.event_name != 'release' && inputs.action != 'redeploy'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python -m playwright install --with-deps chromium
+      - run: python scripts/build.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: LingLong
+          path: dist/
+          retention-days: 7
   publish:
-    if: github.event_name == 'workflow_dispatch' && inputs.version != '' && github.ref == 'refs/heads/main'
+    needs: build
+    if: github.event_name == 'workflow_dispatch' && inputs.action == 'publish' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -23,23 +44,17 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Publish four stable assets
-        env:
+      - uses: actions/download-artifact@v4
+        with:
+          name: LingLong
+          path: assets
+      - env:
           GH_TOKEN: ${{ github.token }}
-          V: ${{ inputs.version }}
         run: |
           set -euo pipefail
+          V=$(cat VERSION)
           [[ "$V" =~ ^[0-9]+(\.[0-9]+){2,3}$ ]]
-          mkdir assets
-          for name in LingLong-WMS.html LingLong-WMS.zip LingLong-Template.xlsx LingLong-Delta.xlsx; do
-            cp "downloads/${name%.*}-V$V.${name##*.}" "assets/$name"
-          done
           cd assets
-          unzip -tq LingLong-WMS.zip
-          unzip -p LingLong-WMS.zip "LingLong-WMS-V$V.html" | cmp - LingLong-WMS.html
-          unzip -p LingLong-WMS.zip pwa/index.html > /tmp/index.html
-          grep -F "<title>LingLong WMS · V$V</title>" /tmp/index.html
-          for f in LingLong-*.xlsx; do unzip -tq "$f"; unzip -p LingLong-WMS.zip "${f%.xlsx}-V$V.xlsx" | cmp - "$f"; done
           gh release create "v$V" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --latest --title "LingLong WMS V$V" --notes "单文件离线使用请下载 LingLong-WMS.html。完整包包含 PWA、模板及使用说明。切换版本前请先导出库存。
 
           [在线体验 · Live demo](https://liusuo135.github.io/LingLong-WMS/) · [使用说明 · Guide](https://github.com/liusuo135/LingLong-WMS#readme)
@@ -47,7 +62,8 @@ jobs:
           Download LingLong-WMS.html for offline use or LingLong-WMS.zip for the full package. Export your workbook before switching versions." LingLong-*
   deploy:
     needs: publish
-    if: always() && !cancelled() && (needs.publish.result == 'success' || (needs.publish.result == 'skipped' && !inputs.version && !github.event.release.prerelease))
+    if: always() && !cancelled() && (needs.publish.result == 'success' || (github.event_name == 'release' && !github.event.release.prerelease) || (inputs.action == 'redeploy' && github.ref == 'refs/heads/main'))
+    concurrency: linglong-pages
     runs-on: ubuntu-latest
     permissions:
       contents: read

@@ -8,14 +8,14 @@
 
 # LingLong WMS · 玲珑仓库
 
-朋友送了我一个几块钱的零件盒，里面还附了一张空白标签纸。
+朋友（小新）送了我一个几块钱的零件盒，里面还附了一张空白标签纸。
 
 往格子上贴「100Ω、0603、±1%」有点挤。哪天换个零件，还得重新贴。我想，**能不能只给格子贴个编号，把里面装了什么交给 Excel 记？**
 
 这就是玲珑仓库的起点。
 
 <p align="center">
-  <img src=".github/assets/first-parts-box.webp" width="600" alt="朋友送的蓝色零件盒，上面放着一张空白标签纸"><br>
+  <img src=".github/assets/first-parts-box.webp" width="600" alt="朋友（小新）送的蓝色零件盒，上面放着一张空白标签纸"><br>
   <em>为了省下反复写标签的麻烦，我写了一个仓库管理系统。</em>
 </p>
 
@@ -58,6 +58,8 @@
 
 ## 开发与参与
 
+[构建与贡献](CONTRIBUTING.md) · [更新日志](CHANGELOG.md) · [源代码](src/)
+
 单文件版无需构建，浏览器打开就能用，无需账号或服务器。[网页版](https://liusuo135.github.io/LingLong-WMS/) 支持安装到主屏幕。切换使用方式前，先导出 Excel，再到新入口打开。
 
 欢迎在 [Issues](https://github.com/liusuo135/LingLong-WMS/issues) 里分享你的收纳场景。反馈问题时，请附上浏览器版本、复现步骤和预期结果。截图和表格尽量使用示例数据。
@@ -68,7 +70,7 @@
 
 个人和企业都可以按 GPLv3 使用，包括商业用途。对外分发时，请遵守 GPLv3 的许可、声明和对应源码要求。如需将玲珑集成到闭源产品中对外交付，可另行洽谈商业授权。
 
-感谢那位送我零件盒的朋友。也谢谢 [pako、sax-js、JsBarcode、Lucide 等开源项目的作者](THIRD-PARTY-NOTICES.md)，让一个小小的 HTML 文件能读写 Excel、打印标签，还能离线工作。
+感谢那位送我零件盒的朋友（小新）。也谢谢 [pako、sax-js、JsBarcode、Lucide 等开源项目的作者](THIRD-PARTY-NOTICES.md)，让一个小小的 HTML 文件能读写 Excel、打印标签，还能离线工作。
 
 ---
 

@@ -1,11 +1,4 @@
-<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="manifest" href="./manifest.webmanifest">
-<link rel="apple-touch-icon" href="./icon-180.png">
-<meta name="theme-color" content="#152234">
-<meta name="apple-mobile-web-app-title" content="LingLong WMS">
-<script>
-if (window.isSecureContext && 'serviceWorker' in navigator && /^https?:$/.test(location.protocol))
- window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).catch(e=>console.warn('Offline cache unavailable',e)))
-</script><title>LingLong WMS · V0.9.8.5</title>
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LingLong WMS · V__VERSION__</title>
 <style>
 *{box-sizing:border-box}body{--bg:#f4f6f8;--paper:white;--ink:#192639;--sub:#69788b;--edge:#e1e6ec;--green:#07845e;--normal:#d5f4e6;--amber:#ab6003;--low:#ffedc7;--red:#cb424b;--zero:#ffe0df;--empty:#edf1f5;margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",Arial,sans-serif;font-variant-numeric:tabular-nums}
 body.dark{color-scheme:dark;--bg:#101721;--paper:#1a2431;--ink:#f1f6fd;--sub:#a5b4c7;--edge:#344153;--green:#55dbaa;--normal:#154337;--amber:#ffca70;--low:#503b24;--red:#ff8f95;--zero:#522e39;--empty:#283342}
@@ -8681,7 +8674,7 @@ const r=d.rules||defaults()
 return [['Key','Value','说明 / Notes'],['Version','1.0','文件协议'],['WarehouseName',d.title||'我的仓库','仓库名称'],['AlertMode',r.pct?'Percentage':'Quantity','预警方式 Quantity / Percentage'],['AlertQuantity',r.min,'低于此数量时提醒'],['AlertPercentage',r.rate,'目标库存百分比 1–100'],['DefaultTargetStock',r.target,'新增物料默认目标库存'],['EnableTransactionLog',+r.logging,'记录新流水 1 开启 / 0 关闭，历史记录始终保留'],...historyRows(d),['GridStart',d.view?.gridStart||'open','地图初始状态 open 全部展开 / closed 全部折叠 / first 仅展开第一个'],...viewFields(d.view||defaultView()),['WarehouseID',d.uid,'仓库 ID'],['Revision',String(d.rev),'文件修订号'],['ExportedAt',d.exported||'','UTC'],...(d.receipts||[]).map(([id,hash])=>['DeltaBatch_'+id,hash,'增量防重 · Keep batch receipt'])]}
 function settingsFrom(d,rs){
 let v=Object.fromEntries(rs.map(a=>[a[0],a[1]]))
-check(v.Version==='1.0',T('仅支持协议 1.0，请使用 V0.9.8.5 新模板。','Only protocol 1.0 is supported. Use the V0.9.8.5 template.'))
+check(v.Version==='1.0',T('仅支持协议 1.0，请使用 V__VERSION__ 新模板。','Only protocol 1.0 is supported. Use the V__VERSION__ template.'))
 check(Object.keys(v).length===rs.length&&['Quantity','Percentage'].includes(v.AlertMode)&&v.WarehouseName?.trim()&&['0','1','TRUE','FALSE'].includes(v.EnableTransactionLog)&&v.Version==='1.0','Settings · '+T('参数缺失或错误','Invalid configuration'))
 check(/^[a-f0-9]{32}$/.test(v.WarehouseID)&&safeInt(v.Revision)&&(v.Revision==='0'?!v.ExportedAt:validLogDate(v.ExportedAt)),'Settings · WarehouseID / Revision / ExportedAt')
 d.uid=+v.Revision===0?d.uid:v.WarehouseID;d.rev=+v.Revision;d.exported=v.ExportedAt||''
@@ -9083,7 +9076,7 @@ function render(indexed=false){
 if(indexed!==true)index();paintWarning();document.body.classList.toggle('dark',mode==='dark'||mode==='auto'&&theme.matches);document.documentElement.lang=en?'en':'zh'
 let ns=T(['仪表盘','库存管理','仓库配置','偏好设置','快捷出入库'],['Dashboard','Inventory','Storage','Settings','Quick stock'])
 $('header').innerHTML='<div class="bar"><div class="logo">'+mark+'LingLong WMS</div><nav>'+[0,1,4,2,3].map(i=>b(ns[i],'navigate('+i+')',['LayoutDashboard','Boxes','Warehouse','Settings','ArrowRightLeft'][i],page===i?'on':'')).join('')+'</nav><span class="status push"><i class="dot" style="background:'+(dirty?'#9ca3af':'#22c55e')+'"></i>'+ (dirty?T('未导出','Not exported'):T('已导出','Exported'))+'</span>'+b(T('导出 Excel','Export Excel'),'out()','Download','primary')+'</div>'
-$('main').innerHTML='<div class="row title wrap"><h1>'+ns[page]+'</h1><small id="draftInfo" role="status"></small><span id="logNotice"></span>'+b(esc(name==='Demo'?T('示例仓库','Demo'):name)+' ▾','files()','FolderOpen','tiny')+'<div class="push"></div>'+(page<2?b(T('移库','Transfer'),'transfer()','ArrowRightLeft')+b(T('新增库存','Add stock'),'edit()','Plus','primary'):page===2?b(addTitle(),'tray()','Plus','primary'):'')+'</div>'+[dashboard,work,storage,settings,quick][page]()+'<footer>LingLong WMS　·　V0.9.8.5　 /　 Designed by 玲珑工坊</footer>'
+$('main').innerHTML='<div class="row title wrap"><h1>'+ns[page]+'</h1><small id="draftInfo" role="status"></small><span id="logNotice"></span>'+b(esc(name==='Demo'?T('示例仓库','Demo'):name)+' ▾','files()','FolderOpen','tiny')+'<div class="push"></div>'+(page<2?b(T('移库','Transfer'),'transfer()','ArrowRightLeft')+b(T('新增库存','Add stock'),'edit()','Plus','primary'):page===2?b(addTitle(),'tray()','Plus','primary'):'')+'</div>'+[dashboard,work,storage,settings,quick][page]()+'<footer>LingLong WMS　·　V__VERSION__　 /　 Designed by 玲珑工坊</footer>'
 logNotice();syncSearch();paintWarning()
 if(page===3&&group===5)previewTag();if(page<2)show();if(page===4){project();jobFocus()}refocus()}
 const states=()=>T(['空闲库位','库存正常','库存不足','缺货占位'],['Empty','In stock','Low stock','Depleted']),colors=['#cbd4df','#15b87a','#f5ab35','#ef6667'],dot=i=>'<span class="dot" style="background:'+colors[i]+'"></span>'
@@ -9617,7 +9610,7 @@ return '<div class="scopeNote">'+(temporary?T('仅内存 · 未缓存','Memory o
 '<div class="scopeCard"><h3>Settings · '+T('应用偏好','Preferences')+'</h3><p>'+T('主题、语言、操作人昵称、扫码开关和音量、出入库默认值、库存预警及六套标签参数。分享前请留意昵称和操作流水。','Theme, language, operator, scanning, sound, operation defaults, alerts and six label profiles. Check names and history before sharing.')+'</p>'+b(T('导出完整仓库 Excel','Export workbook'),'out()','Download','primary')+'</div><div class="scopeCard"><h3>'+T('仅本次作业','Session only')+'</h3><p>'+T('连续扫码授权、筛选、选中库位、打印预览临时调整不随文件恢复。打印机驱动由当前设备管理。浏览器只缓存草稿，请及时导出。','Auto-scan authorization, filters, selection and print overrides stay temporary. Printer drivers stay on the device. Export your browser draft regularly.')+'</p></div>'}
 function aiPrompt(i,english){
  const g=agentGuide(english)
- const text=[g.tasks[i]+' · LingLong WMS V0.9.8.5',g.intro,...g.steps[i],...(i?g.rules:[])]
+ const text=[g.tasks[i]+' · LingLong WMS V__VERSION__',g.intro,...g.steps[i],...(i?g.rules:[])]
  if(i===0){
  const context={warehouse:name,levels:levels.map(j=>({name:db.names[j],active:db.on[j],hidden:db.hidden[j]})),containers:db.trays.length,slots:slots.length,occupied:by.size,free:slots.length-by.size,defaultTarget:db.rules.target,categories:db.s.map(s=>[s.n,s.h])}
  text.push(english?'Current structure only. Verify against the latest attached workbook and ask about differences.':'以下仅为当前结构摘要。请与最新仓库附件核对，有差异先询问。',JSON.stringify(context))
@@ -9652,7 +9645,7 @@ scanPrefs,
 ()=>field('operator',T('操作人昵称','Operator'),prefs.operator,false,'maxlength="48"')+field('amount',T('每次默认数量','Default quantity'),prefs.amount,true,'required')+options('reader',T('默认输入方式','Default input'),[[0,T('手动','Manual')],[1,T('扫码枪','Scanner')]],+prefs.reader)+'<small>'+T('每次进入工作台都需手动启用连续扫码。','Continuous mode requires explicit activation each time.')+'</small>',
 ()=>'<div id="paperFields" oninput="previewTag()">'+printFields()+'</div>',
 ()=>historyPanel()+'<div class="row"><input type="search" id="logSearch" onkeydown="if(event.key===&quot;Enter&quot;)event.preventDefault()" value="'+esc(logTerm)+'" placeholder="'+T('批次号、来源、库位、操作人…','Batch, source, slot, user…')+'" oninput="searchHistory(this.value)">'+b(T('导出筛选结果','Export matches'),'exportLog()','Download')+'</div><div id="logList">'+logView()+'</div>',
-()=>brand()+'<small>LingLong WMS · V0.9.8.5　 /　 QRCode © Kazuhiko Arase<br>Code 128 · JsBarcode · Johan Lindell</small>',backupPanel,aiPanel]
+()=>brand()+'<small>LingLong WMS · V__VERSION__　 /　 QRCode © Kazuhiko Arase<br>Code 128 · JsBarcode · Johan Lindell</small>',backupPanel,aiPanel]
 return '<div class="prefWrap"><div class="panel prefMenu">'+[0,1,2,3,4,5,6,8,9,7].map(i=>b(menuNames()[i],'group='+i+';render()','','bare '+(i===group?'s1':''))).join('')+'</div><form class="panel stack" onsubmit="applyPrefs(event)"><div class="row spread"><h2>'+menuNames()[group]+'</h2>'+scopeTag(group)+'</div>'+scopeHint(group)+panes[group]()+(group<6?'<button class="primary">'+T('应用设置','Apply')+'</button>':'')+'</form></div>'}
 function applyPrefs(e){
 e.preventDefault();if(group>=7)return;let v=id=>safeInt($('#'+id).value)?+$('#'+id).value:NaN
@@ -11878,7 +11871,7 @@ return [false,true].flatMap(lang=>{
 function workbook(d,custom=null,progress=()=>{}){
 const delta=custom?.[0]?.[1]?.[0]?.[0]==='LingLong WMS · Δ'
 let tables=custom||[['README',[
-['LingLong WMS   /   V0.9.8.5','层级名称','启用 1 / 未启用 0','AI 请先阅读本页 · Read this sheet first · AI ↓ D15','隐藏 1 / 显示 0'],
+['LingLong WMS   /   V__VERSION__','层级名称','启用 1 / 未启用 0','AI 请先阅读本页 · Read this sheet first · AI ↓ D15','隐藏 1 / 显示 0'],
 ...levels.map(i=>['L'+(i+1),d.names[i],+d.on[i],['B 列自定义名称。启用后请用 E 列隐藏，勿将 C 列重置为 0。','Containers 每行一组布局。未启用层的编号填 00，启用层从 01 起。','行列固定从 01 起。建议在网页调整层级，以同步库存和旧标签。','历史前缀由网页维护，可留空。前十列表头保持不变。'][i],+d.hidden[i]]),
 ['L5','行',1,'每组最多 200 行、200 列，单个文件共计最多 50,000 格。'],
 ['L6','列',1,'完整编号由六段组成，每段最少两位，以下划线分隔。'],
@@ -12220,7 +12213,7 @@ if(!startIO(5))return
 await probeLocalRead()
 if(window.llLocalReadBlocked){await endIO(true);alert(localReadHint());return}
 try{
-const file=template?'LingLong-Template-V0.9.8.5.xlsx':nextSnapshot()
+const file=template?'LingLong-Template-V__VERSION__.xlsx':nextSnapshot()
 await tail
 const payload=template?blank():{...db,title:name,rev:db.rev+1,exported:new Date().toISOString()}
 check(safeInt(payload.rev),'Revision')
@@ -12240,7 +12233,7 @@ async function deltaTemplate(portable=false){
  if(window.llLocalReadBlocked)throw Error(localReadHint())
  const id='D'+config().uid.slice(0,16).toUpperCase()
  const tables=[['README',[
- ['LingLong WMS · Δ','V0.9.8.5','增量导入  /  Import changes'],
+ ['LingLong WMS · Δ','V__VERSION__','增量导入  /  Import changes'],
  ['BatchID',id,'每批下载一份新模板，重复批次会被拒绝。 / Download a fresh template per batch. Repeats are blocked.'],
  ['WarehouseID',db.uid,'仅用于当前仓库，请保留编号。 / For this warehouse only. Keep this ID.'],
  ['操作','Action','每个库位限一行，六段编码按文本填写。 / One row per slot. Use the full six-part text ID.'],

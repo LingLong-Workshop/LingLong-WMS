@@ -8,7 +8,7 @@
 
 # LingLong WMS
 
-A friend gave me a parts organizer that cost just a few yuan. It came with a sheet of blank labels.
+A friend (小新) gave me a parts organizer that cost just a few yuan. It came with a sheet of blank labels.
 
 Fitting “100Ω, 0603, ±1%” on a tiny label was a squeeze. Every time I moved a part, I’d have to print another one. **What if I just numbered the slots and let Excel keep track of what was inside?**
 
@@ -58,6 +58,8 @@ Settings includes three prompts you can copy into an AI tool of your choice. Pla
 
 ## Development and contributions
 
+[Build and contribute](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · [Source](src/)
+
 The standalone app runs without a build step, a server, or an account. The [web app](https://liusuo135.github.io/LingLong-WMS/) supports installation. Export your workbook before switching between versions or devices.
 
 [Open an issue](https://github.com/liusuo135/LingLong-WMS/issues) with your browser version, steps to reproduce, and what you expected to happen. Use sample data in screenshots and workbooks.
@@ -68,7 +70,7 @@ LingLong WMS is available under **[GPL-3.0-only](LICENSE)** or a separate **[com
 
 Individuals and businesses can use LingLong under GPLv3, including for commercial purposes. When distributing it, follow the GPLv3 terms for licensing, notices and corresponding source. Contact us for separate terms if you need to ship LingLong as part of a proprietary product.
 
-Thanks to the friend who gave me that first parts organizer, and to the [authors of pako, sax-js, JsBarcode, Lucide and other open-source projects](THIRD-PARTY-NOTICES.md). Their work helps one small HTML file handle Excel workbooks, print labels and run offline.
+Thanks to the friend (小新) who gave me that first parts organizer, and to the [authors of pako, sax-js, JsBarcode, Lucide and other open-source projects](THIRD-PARTY-NOTICES.md). Their work helps one small HTML file handle Excel workbooks, print labels and run offline.
 
 ---
 

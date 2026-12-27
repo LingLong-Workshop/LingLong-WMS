@@ -4,7 +4,7 @@ from pathlib import Path
 import webbrowser
 from threading import Timer
 
-page = Path(__file__).with_name("LingLong-WMS-V0.9.8.5.html").read_bytes()
+page = Path(__file__).with_name("LingLong-WMS-V__VERSION__.html").read_bytes()
 address = ("127.0.0.1", 18982)
 host = "%s:%d" % address
 url = "http://" + host + "/"
