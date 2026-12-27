@@ -59,7 +59,11 @@ The standalone app runs without a build step, a server, or an account. The [web 
 
 ## License and thanks
 
-No open-source license has been selected yet. Thanks to the friend who gave me that first parts organizer.
+LingLong WMS is available under **[GPL-3.0-only](LICENSE)** or a separate **[commercial license](COMMERCIAL.md)**.
+
+Individuals and businesses can use LingLong under GPLv3, including for commercial purposes. When distributing it, follow the GPLv3 terms for licensing, notices and corresponding source. Contact us for separate terms if you need to ship LingLong as part of a proprietary product.
+
+Thanks to the friend who gave me that first parts organizer, and to the [authors of pako, sax-js, JsBarcode, Lucide and other open-source projects](THIRD-PARTY-NOTICES.md). Their work helps one small HTML file handle Excel workbooks, print labels and run offline.
 
 ---
 
