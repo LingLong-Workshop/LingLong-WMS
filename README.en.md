@@ -48,9 +48,19 @@ Rename any of the first four levels. At home, “Room → Drawer” might make m
 
 Each category gets its own worksheet. Track resistance, package, and tolerance for resistors, or style, color, and size for clothing. For bulk changes, download a template, fill in ADD, UPDATE, DELETE, IN, or OUT, and review the batch before applying it.
 
-To switch computers, export the full workbook and open it in LingLong. Your layout, stock, preferences, and recorded transactions travel together. **Even if you stop using LingLong, you can still read and edit your inventory in Excel.**
+To switch computers, export the full workbook and open it in LingLong. Your layout, stock, preferences, and recorded transactions travel together.
 
 > Your browser saves a local draft. It does not update the original workbook. In temporary mode, export and check your download before refreshing or closing the page.
+
+## We hope you outgrow LingLong someday
+
+Maybe you started with a single parts box, just like we did. We hope LingLong helps you set up your first workshop, fill your first warehouse, and grow to the point where you need a larger ERP system.
+
+When that day comes, the Excel workbook you already have gives you a head start. It’s unencrypted, and you can read and edit it without LingLong. You don’t need to ask us for your data or pay to get it back.
+
+Your current stock can become your opening balances. Check how the new system maps fields and whether it accepts historical transactions. Keep the original workbook and any archived logs so you can always trace what changed.
+
+**We want you to stay because LingLong works for you. When you’re ready to move on, we want leaving to be as easy as getting started.**
 
 ## Bring your own AI
 
