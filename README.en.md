@@ -58,7 +58,7 @@ Settings includes three prompts you can copy into an AI tool of your choice. Pla
 
 ## Development and contributions
 
-The standalone app runs without a build step, a server, or an account. The [web app](docs/) supports installation. Export your workbook before switching between versions or devices.
+The standalone app runs without a build step, a server, or an account. The [web app](https://liusuo135.github.io/LingLong-WMS/) supports installation. Export your workbook before switching between versions or devices.
 
 [Open an issue](https://github.com/liusuo135/LingLong-WMS/issues) with your browser version, steps to reproduce, and what you expected to happen. Use sample data in screenshots and workbooks.
 
