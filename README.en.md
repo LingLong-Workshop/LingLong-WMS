@@ -4,6 +4,8 @@
 
 <p align="center"><a href="README.md">简体中文</a> · <strong>English</strong></p>
 
+<p align="center"><strong>V0.9.8.5</strong> · <a href="https://liusuo135.github.io/LingLong-WMS/">Live demo (pending)</a> · <a href="https://github.com/liusuo135/LingLong-WMS/raw/refs/heads/main/downloads/LingLong-WMS-V0.9.8.5.html">Download HTML</a> · <a href="https://github.com/liusuo135/LingLong-WMS/raw/refs/heads/main/downloads/LingLong-WMS-V0.9.8.5.zip">Full package</a></p>
+
 # LingLong WMS
 
 A friend gave me a parts organizer that cost just a few yuan.
@@ -51,7 +53,7 @@ Settings includes three prompts you can copy into an AI tool of your choice. Pla
 
 ## Development and contributions
 
-The standalone app runs without a build step, a server, or an account. This repository currently contains the documentation and artwork only. Source code and automated builds are not published yet.
+The standalone app runs without a build step, a server, or an account. The [web app](docs/) supports installation. Export your workbook before switching between versions or devices.
 
 [Open an issue](https://github.com/liusuo135/LingLong-WMS/issues) with your browser version, steps to reproduce, and what you expected to happen. Use sample data in screenshots and workbooks.
 

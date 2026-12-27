@@ -4,6 +4,8 @@
 
 <p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a></p>
 
+<p align="center"><strong>V0.9.8.5</strong> · <a href="https://liusuo135.github.io/LingLong-WMS/">在线体验（待启用）</a> · <a href="https://github.com/liusuo135/LingLong-WMS/raw/refs/heads/main/downloads/LingLong-WMS-V0.9.8.5.html">下载单文件</a> · <a href="https://github.com/liusuo135/LingLong-WMS/raw/refs/heads/main/downloads/LingLong-WMS-V0.9.8.5.zip">完整下载包</a></p>
+
 # LingLong WMS · 玲珑仓库
 
 朋友送了我一个几块钱的零件盒。
@@ -51,7 +53,7 @@
 
 ## 开发与参与
 
-单文件版无需构建，浏览器打开就能用，无需账号或服务器。目前仓库只收录项目文档和配图，源码及自动构建流程尚未发布。
+单文件版无需构建，浏览器打开就能用，无需账号或服务器。[网页版](docs/) 支持安装到主屏幕。切换使用方式前，先导出 Excel，再到新入口打开。
 
 欢迎在 [Issues](https://github.com/liusuo135/LingLong-WMS/issues) 里分享你的收纳场景。反馈问题时，请附上浏览器版本、复现步骤和预期结果。截图和表格尽量使用示例数据。
 
