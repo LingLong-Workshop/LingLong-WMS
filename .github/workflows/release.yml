@@ -61,7 +61,7 @@ jobs:
           cd assets
           gh release create "v$V" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --latest --title "LingLong WMS V$V" --notes "单文件离线使用请下载 LingLong-WMS.html。完整包包含 PWA、模板及使用说明。切换版本前请先导出库存。
 
-          [在线体验 · Live demo](https://liusuo135.github.io/LingLong-WMS/) · [使用说明 · Guide](https://github.com/liusuo135/LingLong-WMS#readme)
+          [在线体验 · Live demo](https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY#*/}/) · [使用说明 · Guide](${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}#readme)
 
           Download LingLong-WMS.html for offline use or LingLong-WMS.zip for the full package. Export your workbook before switching versions." LingLong-*
   deploy:
