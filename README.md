@@ -4,7 +4,7 @@
 
 <p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a></p>
 
-<p align="center"><strong><a href="https://github.com/liusuo135/LingLong-WMS/releases/latest">最新发行版</a></strong> · <a href="https://liusuo135.github.io/LingLong-WMS/">在线体验</a> · <a href="https://github.com/liusuo135/LingLong-WMS/releases/latest/download/LingLong-WMS.html">下载单文件</a> · <a href="https://github.com/liusuo135/LingLong-WMS/releases/latest/download/LingLong-WMS.zip">完整下载包</a> · <a href="https://github.com/liusuo135/LingLong-WMS/releases/latest/download/LingLong-Template.xlsx">下载模板</a> · <a href="https://github.com/liusuo135/LingLong-WMS/releases/latest/download/LingLong-Delta.xlsx">下载增量模板</a></p>
+<p align="center"><strong><a href="https://github.com/LingLong-Workshop/LingLong-WMS/releases/latest">最新发行版</a></strong> · <a href="https://linglong-workshop.github.io/LingLong-WMS/">在线体验</a> · <a href="https://github.com/LingLong-Workshop/LingLong-WMS/releases/latest/download/LingLong-WMS.html">下载单文件</a> · <a href="https://github.com/LingLong-Workshop/LingLong-WMS/releases/latest/download/LingLong-WMS.zip">完整下载包</a> · <a href="https://github.com/LingLong-Workshop/LingLong-WMS/releases/latest/download/LingLong-Template.xlsx">下载模板</a> · <a href="https://github.com/LingLong-Workshop/LingLong-WMS/releases/latest/download/LingLong-Delta.xlsx">下载增量模板</a></p>
 
 # LingLong WMS · 玲珑仓库
 
@@ -70,9 +70,9 @@
 
 [构建与贡献](CONTRIBUTING.md) · [更新日志](CHANGELOG.md) · [源代码](src/)
 
-单文件版无需构建，浏览器打开就能用，无需账号或服务器。[网页版](https://liusuo135.github.io/LingLong-WMS/) 支持安装到主屏幕。切换使用方式前，先导出 Excel，再到新入口打开。
+单文件版无需构建，浏览器打开就能用，无需账号或服务器。[网页版](https://linglong-workshop.github.io/LingLong-WMS/) 支持安装到主屏幕。切换使用方式前，先导出 Excel，再到新入口打开。
 
-欢迎在 [Issues](https://github.com/liusuo135/LingLong-WMS/issues) 里分享你的收纳场景。反馈问题时，请附上浏览器版本、复现步骤和预期结果。截图和表格尽量使用示例数据。
+欢迎在 [Issues](https://github.com/LingLong-Workshop/LingLong-WMS/issues) 里分享你的收纳场景。反馈问题时，请附上浏览器版本、复现步骤和预期结果。截图和表格尽量使用示例数据。
 
 ## 许可与致谢
 
