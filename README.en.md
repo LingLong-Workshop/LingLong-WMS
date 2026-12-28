@@ -4,7 +4,7 @@
 
 <p align="center"><a href="README.md">简体中文</a> · <strong>English</strong></p>
 
-<p align="center"><strong><a href="https://github.com/liusuo135/LingLong-WMS/releases/latest">Latest release</a></strong> · <a href="https://liusuo135.github.io/LingLong-WMS/">Live demo</a> · <a href="https://github.com/liusuo135/LingLong-WMS/releases/latest/download/LingLong-WMS.html">Download HTML</a> · <a href="https://github.com/liusuo135/LingLong-WMS/releases/latest/download/LingLong-WMS.zip">Full package</a> · <a href="https://github.com/liusuo135/LingLong-WMS/releases/latest/download/LingLong-Template.xlsx">Workbook template</a> · <a href="https://github.com/liusuo135/LingLong-WMS/releases/latest/download/LingLong-Delta.xlsx">Delta template</a></p>
+<p align="center"><strong><a href="https://github.com/LingLong-Workshop/LingLong-WMS/releases/latest">Latest release</a></strong> · <a href="https://linglong-workshop.github.io/LingLong-WMS/">Live demo</a> · <a href="https://github.com/LingLong-Workshop/LingLong-WMS/releases/latest/download/LingLong-WMS.html">Download HTML</a> · <a href="https://github.com/LingLong-Workshop/LingLong-WMS/releases/latest/download/LingLong-WMS.zip">Full package</a> · <a href="https://github.com/LingLong-Workshop/LingLong-WMS/releases/latest/download/LingLong-Template.xlsx">Workbook template</a> · <a href="https://github.com/LingLong-Workshop/LingLong-WMS/releases/latest/download/LingLong-Delta.xlsx">Delta template</a></p>
 
 # LingLong WMS
 
@@ -70,9 +70,9 @@ Settings includes three prompts you can copy into an AI tool of your choice. Pla
 
 [Build and contribute](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · [Source](src/)
 
-The standalone app runs without a build step, a server, or an account. The [web app](https://liusuo135.github.io/LingLong-WMS/) supports installation. Export your workbook before switching between versions or devices.
+The standalone app runs without a build step, a server, or an account. The [web app](https://linglong-workshop.github.io/LingLong-WMS/) supports installation. Export your workbook before switching between versions or devices.
 
-[Open an issue](https://github.com/liusuo135/LingLong-WMS/issues) with your browser version, steps to reproduce, and what you expected to happen. Use sample data in screenshots and workbooks.
+[Open an issue](https://github.com/LingLong-Workshop/LingLong-WMS/issues) with your browser version, steps to reproduce, and what you expected to happen. Use sample data in screenshots and workbooks.
 
 ## License and thanks
 
